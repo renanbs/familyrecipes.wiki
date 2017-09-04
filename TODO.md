@@ -1,4 +1,5 @@
 * [X] Create View does not save ingredients
+* [ ] Add view to add ingredients in recipe create view
 * [ ] Limit card deck to max 3 cards per line
 * [ ] Add a slug field to recipes
 * [ ] Add the possibility to upload at leat 4 images
